@@ -1,0 +1,6 @@
+# Generated PDFs
+*.pdf
+
+# Editor and IDE configuration
+.idea/
+.vscode/
