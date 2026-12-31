@@ -23,7 +23,7 @@ Generated PDFs are not tracked (see `.gitignore`); compile them locally. The Typ
 
 ---
 
-## 🇮🇹 Italiano
+## 🇮🇹 IT
 
 ### Requisiti e font
 
@@ -76,7 +76,7 @@ La libreria principale è `template/lib.typ`; qui si modificano spaziatura, tito
 
 ---
 
-## 🇬🇧 English
+## 🇬🇧 EN
 
 ### Requirements and fonts
 
