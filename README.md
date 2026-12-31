@@ -136,3 +136,5 @@ The main library is `en/template/lib.typ`; spacing, headings, margins, colours a
 - **Licenza del progetto / Project licence**: Licenza MIT; il testo completo è nel file `LICENSE`. / MIT License; the full text is in the `LICENSE` file..
 
 Dettagli completi in [`CREDITS.md`](CREDITS.md).
+
+⚠️ **Il template è fatto principalmente per essere utilizzato da me.** ⚠️
