@@ -133,6 +133,6 @@ The main library is `en/template/lib.typ`; spacing, headings, margins, colours a
 
 - **Font**: testo e matematica usano New Computer Modern e New Computer Modern Math inclusi in Typst; il codice usa DejaVu Sans Mono, anch'esso incluso in Typst. Dettagli e licenze in `CREDITS.md`.
 - **Typst**: il template richiede Typst, che non è incluso nel repository; dettagli in `CREDITS.md`.
-- **Licenza del progetto / Project licence**: Licenza MIT; il testo completo è nel file `LICENSE` (da aggiungere su GitHub). / MIT License; the full text is in the `LICENSE` file (to be added on GitHub).
+- **Licenza del progetto / Project licence**: Licenza MIT; il testo completo è nel file `LICENSE`. / MIT License; the full text is in the `LICENSE` file..
 
 Dettagli completi in [`CREDITS.md`](CREDITS.md).
